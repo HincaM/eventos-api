@@ -7,19 +7,19 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Eventos.Infrastructure.Persistence.Repositories;
 
-public class EventoRepository(EventosDbContext dbContext, IDateTimeProvider dateTimeProvider) : IEventoRepository
+public class EventoRepository(EventosDbContext dbContext, IDateTimeProvider dateTimeProvider) : Repository<Evento>(dbContext), IEventoRepository
 {
-    public Task<Evento?> GetByIdAsync(Guid id, CancellationToken cancellationToken) =>
-        dbContext.Eventos.FirstOrDefaultAsync(e => e.Id == id, cancellationToken);
+    public async Task<Evento?> GetByIdAsync(Guid id, CancellationToken cancellationToken) =>
+        await GetQuery().FirstOrDefaultAsync(e => e.Id == id, cancellationToken);
 
-    public Task<List<Evento>> GetActivosPorVenueAsync(int venueId, CancellationToken cancellationToken) =>
-        dbContext.Eventos.AsNoTracking()
+    public async Task<List<Evento>> GetActivosPorVenueAsync(int venueId, CancellationToken cancellationToken) =>
+        await GetQuery()
             .Where(e => e.VenueId == venueId && e.Estado == EstadoEvento.Activo)
             .ToListAsync(cancellationToken);
 
-    public Task<List<Evento>> ListAsync(EventoFiltro filtro, CancellationToken cancellationToken)
+    public async Task<List<Evento>> ListAsync(EventoFiltro filtro, CancellationToken cancellationToken)
     {
-        var query = dbContext.Eventos.AsNoTracking().AsQueryable();
+        IQueryable<Evento> query = GetQuery();
 
         if (filtro.Tipo is not null)
         {
@@ -31,6 +31,12 @@ public class EventoRepository(EventosDbContext dbContext, IDateTimeProvider date
             query = query.Where(e => e.FechaInicio >= filtro.FechaDesde);
         }
 
+        if (filtro.FechaHasta is not null)
+        {
+            var finDelDia = filtro.FechaHasta.Value.Date.AddDays(1);
+            query = query.Where(e => e.FechaInicio < finDelDia);
+        }
+
         if (filtro.VenueId is not null)
         {
             query = query.Where(e => e.VenueId == filtro.VenueId);
@@ -38,7 +44,7 @@ public class EventoRepository(EventosDbContext dbContext, IDateTimeProvider date
 
         if (!string.IsNullOrWhiteSpace(filtro.Titulo))
         {
-            query = query.Where(e => e.Titulo.Contains(filtro.Titulo));
+            query = query.Where(e => e.Titulo.ToUpper().Contains(filtro.Titulo.ToUpper()));
         }
 
         if (filtro.Estado is not null)
@@ -53,12 +59,12 @@ public class EventoRepository(EventosDbContext dbContext, IDateTimeProvider date
             };
         }
 
-        return query.ToListAsync(cancellationToken);
+        return await query.ToListAsync(cancellationToken);
     }
 
     public async Task AddAsync(Evento evento, CancellationToken cancellationToken)
     {
-        await dbContext.Eventos.AddAsync(evento, cancellationToken);
-        await dbContext.SaveChangesAsync(cancellationToken);
+        await Add(evento, cancellationToken);
+        await SaveChanges(cancellationToken);
     }
 }

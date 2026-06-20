@@ -5,11 +5,11 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Eventos.Infrastructure.Persistence.Repositories;
 
-public class VenueRepository(EventosDbContext dbContext) : IVenueRepository
+public class VenueRepository(EventosDbContext dbContext) : Repository<Venue>(dbContext), IVenueRepository
 {
     public Task<Venue?> GetByIdAsync(int id, CancellationToken cancellationToken) =>
-        dbContext.Venues.AsNoTracking().FirstOrDefaultAsync(v => v.Id == id, cancellationToken);
+        GetQuery().FirstOrDefaultAsync(v => v.Id == id, cancellationToken);
 
     public Task<List<Venue>> GetAllAsync(CancellationToken cancellationToken) =>
-        dbContext.Venues.AsNoTracking().ToListAsync(cancellationToken);
+        GetQuery().ToListAsync(cancellationToken);
 }

@@ -51,7 +51,7 @@ public class CrearEventoCommandValidator : AbstractValidator<CrearEventoCommand>
                 {
                     context.AddFailure(
                         nameof(CrearEventoCommand.CapacidadMaxima),
-                        "La capacidad maxima no puede superar la capacidad del venue.");
+                        $"La capacidad máxima no puede superar la capacidad del venue. (Capacidad máxima {venue.Capacidad})");
                 }
             });
     }

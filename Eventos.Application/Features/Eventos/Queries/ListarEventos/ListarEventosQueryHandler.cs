@@ -10,7 +10,8 @@ public class ListarEventosQueryHandler(IEventoService eventoService)
 {
     public Task<ErrorOr<List<EventoResponse>>> Handle(ListarEventosQuery request, CancellationToken cancellationToken)
     {
-        var filtro = new EventoFiltro(request.Tipo, request.FechaDesde, request.VenueId, request.Estado, request.Titulo);
+        var filtro = new EventoFiltro(
+            request.Tipo, request.FechaDesde, request.FechaHasta, request.VenueId, request.Estado, request.Titulo);
         return eventoService.ListarAsync(filtro, cancellationToken);
     }
 }

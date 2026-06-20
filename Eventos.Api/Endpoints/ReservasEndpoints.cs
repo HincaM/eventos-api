@@ -13,7 +13,7 @@ public class ReservasEndpoints : IEndpointsModule
         var group = app.MapGroup("reservas").WithTags("Reservas");
 
         group.MapPost("reservar-entrada", ReservarEntrada);
-        group.MapPatch("confirmar-pago/{id:guid}", ConfirmarPago);
+        group.MapPatch("confirmar-pago/{id:guid}", ConfirmarPago).RequireAuthorization();
         group.MapPatch("cancelar/{id:guid}", CancelarReserva);
     }
 

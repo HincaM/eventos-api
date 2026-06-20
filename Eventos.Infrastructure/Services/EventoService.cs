@@ -28,10 +28,7 @@ public class EventoService(
         CancellationToken cancellationToken)
     {
         var venue = await venueRepository.GetByIdAsync(venueId, cancellationToken);
-        if (venue is null)
-        {
-            return DomainErrors.Venue.NoEncontrado;
-        }
+        if (venue is null) return DomainErrors.Venue.NoEncontrado;
 
         var ahora = dateTimeProvider.Now;
 
@@ -42,14 +39,24 @@ public class EventoService(
             fechaInicio, fechaFin, precioFinal, tipo, EstadoEvento.Activo);
 
         var eventosDelVenue = await eventoRepository.GetActivosPorVenueAsync(venueId, cancellationToken);
+        
         if (solapamientoService.HaySolapamiento(evento, eventosDelVenue))
-        {
             return DomainErrors.Evento.SolapamientoDeVenue;
-        }
 
         await eventoRepository.AddAsync(evento, cancellationToken);
 
-        return ToResponse(evento, ahora);
+        return new EventoResponse(
+            evento.Id,
+            evento.Titulo,
+            evento.Descripcion,
+            evento.VenueId,
+            evento.CapacidadMaxima,
+            evento.FechaInicio,
+            evento.FechaFin,
+            evento.Precio,
+            evento.Tipo.ToString(),
+            evento.EstadoActual(ahora).ToString()
+            );
     }
 
     public async Task<ErrorOr<List<EventoResponse>>> ListarAsync(
@@ -58,7 +65,18 @@ public class EventoService(
         var ahora = dateTimeProvider.Now;
         var eventos = await eventoRepository.ListAsync(filtro, cancellationToken);
 
-        return eventos.Select(evento => ToResponse(evento, ahora)).ToList();
+        return eventos.Select(evento => new EventoResponse(
+            evento.Id,
+            evento.Titulo,
+            evento.Descripcion,
+            evento.VenueId,
+            evento.CapacidadMaxima,
+            evento.FechaInicio,
+            evento.FechaFin,
+            evento.Precio,
+            evento.Tipo.ToString(),
+            evento.EstadoActual(ahora).ToString()
+            )).ToList();
     }
 
     public async Task<ErrorOr<ReporteOcupacionEventoResponse>> ObtenerReporteOcupacionAsync(
@@ -87,15 +105,4 @@ public class EventoService(
             evento.EstadoActual(dateTimeProvider.Now).ToString());
     }
 
-    private static EventoResponse ToResponse(Evento evento, DateTime ahora) => new(
-        evento.Id,
-        evento.Titulo,
-        evento.Descripcion,
-        evento.VenueId,
-        evento.CapacidadMaxima,
-        evento.FechaInicio,
-        evento.FechaFin,
-        evento.Precio,
-        evento.Tipo.ToString(),
-        evento.EstadoActual(ahora).ToString());
 }

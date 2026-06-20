@@ -12,9 +12,9 @@ public class EventosEndpoints : IEndpointsModule
     {
         var group = app.MapGroup("eventos").WithTags("Eventos");
 
-        group.MapPost("/", CrearEvento);
+        group.MapPost("/", CrearEvento).RequireAuthorization();
         group.MapGet("/", ListarEventos);
-        group.MapGet("/{id:guid}/reporte-ocupacion", ObtenerReporteOcupacion);
+        group.MapGet("/{id:guid}/reporte-ocupacion", ObtenerReporteOcupacion).RequireAuthorization();
     }
 
     private static async Task<IResult> CrearEvento(CrearEventoCommand request, ISender sender, CancellationToken cancellationToken)

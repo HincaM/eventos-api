@@ -80,16 +80,33 @@ dotnet ef migrations add <NombreMigracion> --project Eventos.Infrastructure --st
 dotnet ef database update --project Eventos.Infrastructure --startup-project Eventos.Api
 ```
 
+## Autenticación
+
+Las acciones administrativas requieren un JWT obtenido en `/auth/login`. El usuario administrador se crea por seed (migración `AddUsuarios`) en la tabla `Usuarios`:
+
+| Usuario | Contraseña |
+|---------|------------|
+| `admin` | `Admin123!` |
+
+```bash
+curl -X POST http://localhost:5267/auth/login -H "Content-Type: application/json" -d '{"username":"admin","password":"Admin123!"}'
+```
+
+La respuesta incluye `token`; envíalo como `Authorization: Bearer <token>` en los endpoints protegidos.
+
+La clave de firma del JWT (`Jwt:Key` en `appsettings.json`) es un valor de desarrollo. En un despliegue real debe moverse a `dotnet user-secrets` o variables de entorno (el proyecto ya tiene `UserSecretsId` configurado).
+
 ## Endpoints principales
 
-| Método | Ruta | Descripción |
-|--------|------|-------------|
-| `POST` | `/eventos` | Crear evento |
-| `GET` | `/eventos` | Listar eventos (filtros opcionales) |
-| `GET` | `/eventos/{id}/reporte-ocupacion` | Reporte de ocupación |
-| `POST` | `/reservas/reservar-entrada` | Reservar entrada |
-| `PATCH` | `/reservas/confirmar-pago/{id}` | Confirmar pago |
-| `PATCH` | `/reservas/cancelar/{id}` | Cancelar reserva |
+| Método | Ruta | Descripción | Acceso |
+|--------|------|-------------|--------|
+| `POST` | `/auth/login` | Iniciar sesión (devuelve JWT) | Público |
+| `POST` | `/eventos` | Crear evento | **Admin** |
+| `GET` | `/eventos` | Listar eventos (filtros opcionales) | Público |
+| `GET` | `/eventos/{id}/reporte-ocupacion` | Reporte de ocupación | **Admin** |
+| `POST` | `/reservas/reservar-entrada` | Reservar entrada | Público |
+| `PATCH` | `/reservas/confirmar-pago/{id}` | Confirmar pago | **Admin** |
+| `PATCH` | `/reservas/cancelar/{id}` | Cancelar reserva | Público |
 
 Ejemplos de peticiones en `Eventos.Api/Eventos.Api.http`.
 

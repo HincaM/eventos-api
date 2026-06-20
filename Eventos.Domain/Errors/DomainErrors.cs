@@ -22,6 +22,12 @@ public static class DomainErrors
             "Evento.SolapamientoDeVenue", "El venue ya tiene un evento activo en ese horario.");
     }
 
+    public static class Auth
+    {
+        public static readonly Error CredencialesInvalidas = Error.Unauthorized(
+            "Auth.CredencialesInvalidas", "Usuario o contraseña incorrectos.");
+    }
+
     public static class Reserva
     {
         public static readonly Error NoEncontrada = Error.NotFound(

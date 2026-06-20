@@ -167,3 +167,6 @@ E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Api\bin\Debug
 E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Api\obj\Debug\net10.0\Eventos.Api.MvcApplicationPartsAssemblyInfo.cs
+E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Api\obj\Debug\net10.0\Eventos.Api.sourcelink.json
+E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Api\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Api\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

@@ -3,4 +3,5 @@
   <Project Path="Eventos.Application/Eventos.Application.csproj" Id="c9127af5-f1e4-4ca7-bf1d-e038c63f65b8" />
   <Project Path="Eventos.Domain/Eventos.Domain.csproj" Id="a586bce9-6939-42d3-a5bf-56924c8e0bdc" />
   <Project Path="Eventos.Infrastructure/Eventos.Infrastructure.csproj" Id="f53316c4-3b14-4b04-9da3-1c908bce2f56" />
+  <Project Path="Eventos.Tests/Eventos.Tests.csproj" />
 </Solution>

@@ -1,5 +1,6 @@
 using Eventos.Application.Interfaces.Repositories;
 using Eventos.Application.Interfaces.Services;
+using Eventos.Infrastructure.Auth;
 using Eventos.Infrastructure.Persistence.Context;
 using Eventos.Infrastructure.Persistence.Repositories;
 using Eventos.Infrastructure.Services;
@@ -20,6 +21,7 @@ public static class DependencyInjection
         services.AddScoped<IEventoRepository, EventoRepository>();
         services.AddScoped<IReservaRepository, ReservaRepository>();
         services.AddScoped<IVenueRepository, VenueRepository>();
+        services.AddScoped<IUsuarioRepository, UsuarioRepository>();
 
         services.AddSingleton<IDateTimeProvider, SystemDateTimeProvider>();
         services.AddSingleton<ICodigoReservaGenerator, CodigoReservaGenerator>();
@@ -27,6 +29,10 @@ public static class DependencyInjection
         services.AddScoped<IEventoService, EventoService>();
         services.AddScoped<IReservaService, ReservaService>();
         services.AddScoped<IVenueService, VenueService>();
+
+        services.Configure<JwtOptions>(options => configuration.GetSection("Jwt").Bind(options));
+        services.AddSingleton<IJwtTokenGenerator, JwtTokenGenerator>();
+        services.AddScoped<IAuthService, AuthService>();
 
         return services;
     }

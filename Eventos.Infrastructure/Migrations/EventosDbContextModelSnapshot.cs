@@ -121,6 +121,38 @@ namespace Eventos.Infrastructure.Migrations
                     b.ToTable("Reservas", (string)null);
                 });
 
+            modelBuilder.Entity("Eventos.Domain.Entities.Usuario", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("PasswordHash")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
+
+                    b.Property<string>("Username")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Username")
+                        .IsUnique();
+
+                    b.ToTable("Usuarios", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("11111111-1111-1111-1111-111111111111"),
+                            PasswordHash = "/vLBafDbyTcB8dRUDjjj0w==.lRyAWqWvJkf0Ovbc9y+uHir2lqwixXU6JEAYkqJbMfw=",
+                            Username = "admin"
+                        });
+                });
+
             modelBuilder.Entity("Eventos.Domain.Entities.Venue", b =>
                 {
                     b.Property<int>("Id")

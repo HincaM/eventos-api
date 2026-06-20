@@ -3,6 +3,50 @@
   "WorkspaceRootPath": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\persistence\\repositories\\eventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\persistence\\repositories\\eventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9127AF5-F1E4-4CA7-BF1D-E038C63F65B8}|Eventos.Application\\Eventos.Application.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.application\\features\\eventos\\queries\\listareventos\\listareventosqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9127AF5-F1E4-4CA7-BF1D-E038C63F65B8}|Eventos.Application\\Eventos.Application.csproj|solutionrelative:eventos.application\\features\\eventos\\queries\\listareventos\\listareventosqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9127AF5-F1E4-4CA7-BF1D-E038C63F65B8}|Eventos.Application\\Eventos.Application.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.application\\features\\eventos\\commands\\crearevento\\creareventocommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9127AF5-F1E4-4CA7-BF1D-E038C63F65B8}|Eventos.Application\\Eventos.Application.csproj|solutionrelative:eventos.application\\features\\eventos\\commands\\crearevento\\creareventocommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9127AF5-F1E4-4CA7-BF1D-E038C63F65B8}|Eventos.Application\\Eventos.Application.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.application\\features\\eventos\\commands\\crearevento\\creareventocommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9127AF5-F1E4-4CA7-BF1D-E038C63F65B8}|Eventos.Application\\Eventos.Application.csproj|solutionrelative:eventos.application\\features\\eventos\\commands\\crearevento\\creareventocommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\persistence\\configurations\\eventoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\persistence\\configurations\\eventoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\services\\venueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\services\\venueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\persistence\\repositories\\venuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\persistence\\repositories\\venuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\persistence\\repositories\\reservarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\persistence\\repositories\\reservarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\persistence\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\persistence\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66BA6D00-582D-7997-2906-E5DB20352A51}|Eventos.Api\\Eventos.Api.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.api\\endpoints\\eventosendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66BA6D00-582D-7997-2906-E5DB20352A51}|Eventos.Api\\Eventos.Api.csproj|solutionrelative:eventos.api\\endpoints\\eventosendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C9127AF5-F1E4-4CA7-BF1D-E038C63F65B8}|Eventos.Application\\Eventos.Application.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.application\\features\\venues\\queries\\listarvenues\\listarvenuesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9127AF5-F1E4-4CA7-BF1D-E038C63F65B8}|Eventos.Application\\Eventos.Application.csproj|solutionrelative:eventos.application\\features\\venues\\queries\\listarvenues\\listarvenuesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -23,16 +67,8 @@
       "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{66BA6D00-582D-7997-2906-E5DB20352A51}|Eventos.Api\\Eventos.Api.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{66BA6D00-582D-7997-2906-E5DB20352A51}|Eventos.Api\\Eventos.Api.csproj|solutionrelative:eventos.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\persistence\\configurations\\reservaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\persistence\\configurations\\reservaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\persistence\\configurations\\eventoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|solutionrelative:eventos.infrastructure\\persistence\\configurations\\eventoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F53316C4-3B14-4B04-9DA3-1C908BCE2F56}|Eventos.Infrastructure\\Eventos.Infrastructure.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.infrastructure\\persistence\\context\\eventosdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -102,10 +138,6 @@
       "RelativeMoniker": "D:0:0:{66BA6D00-582D-7997-2906-E5DB20352A51}|Eventos.Api\\Eventos.Api.csproj|solutionrelative:eventos.api\\endpoints\\reservasendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{66BA6D00-582D-7997-2906-E5DB20352A51}|Eventos.Api\\Eventos.Api.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.api\\endpoints\\eventosendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66BA6D00-582D-7997-2906-E5DB20352A51}|Eventos.Api\\Eventos.Api.csproj|solutionrelative:eventos.api\\endpoints\\eventosendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{66BA6D00-582D-7997-2906-E5DB20352A51}|Eventos.Api\\Eventos.Api.csproj|e:\\private\\juan\\pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\eventos.api\\common\\interfaces\\iendpointsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{66BA6D00-582D-7997-2906-E5DB20352A51}|Eventos.Api\\Eventos.Api.csproj|solutionrelative:eventos.api\\common\\interfaces\\iendpointsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -138,32 +170,106 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ListarVenuesQueryHandler.cs",
-              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Venues\\Queries\\ListarVenues\\ListarVenuesQueryHandler.cs",
-              "RelativeDocumentMoniker": "Eventos.Application\\Features\\Venues\\Queries\\ListarVenues\\ListarVenuesQueryHandler.cs",
-              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Venues\\Queries\\ListarVenues\\ListarVenuesQueryHandler.cs",
-              "RelativeToolTip": "Eventos.Application\\Features\\Venues\\Queries\\ListarVenues\\ListarVenuesQueryHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Title": "EventoRepository.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Repositories\\EventoRepository.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Repositories\\EventoRepository.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Repositories\\EventoRepository.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Repositories\\EventoRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAnwD0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T15:25:07.384Z",
+              "WhenOpened": "2026-06-20T16:17:07.811Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "VenuesEndpoints.cs",
-              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Endpoints\\VenuesEndpoints.cs",
-              "RelativeDocumentMoniker": "Eventos.Api\\Endpoints\\VenuesEndpoints.cs",
-              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Endpoints\\VenuesEndpoints.cs",
-              "RelativeToolTip": "Eventos.Api\\Endpoints\\VenuesEndpoints.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ListarEventosQueryHandler.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Eventos\\Queries\\ListarEventos\\ListarEventosQueryHandler.cs",
+              "RelativeDocumentMoniker": "Eventos.Application\\Features\\Eventos\\Queries\\ListarEventos\\ListarEventosQueryHandler.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Eventos\\Queries\\ListarEventos\\ListarEventosQueryHandler.cs",
+              "RelativeToolTip": "Eventos.Application\\Features\\Eventos\\Queries\\ListarEventos\\ListarEventosQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T15:24:07.195Z",
+              "WhenOpened": "2026-06-20T17:53:04.241Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "CrearEventoCommandValidator.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Eventos\\Commands\\CrearEvento\\CrearEventoCommandValidator.cs",
+              "RelativeDocumentMoniker": "Eventos.Application\\Features\\Eventos\\Commands\\CrearEvento\\CrearEventoCommandValidator.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Eventos\\Commands\\CrearEvento\\CrearEventoCommandValidator.cs",
+              "RelativeToolTip": "Eventos.Application\\Features\\Eventos\\Commands\\CrearEvento\\CrearEventoCommandValidator.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAnwCsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:24:15.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Repositories\\Repository.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Repositories\\Repository.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:13:54.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VenueRepository.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Repositories\\VenueRepository.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Repositories\\VenueRepository.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Repositories\\VenueRepository.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Repositories\\VenueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:09:26.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VenueService.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Services\\VenueService.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Services\\VenueService.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Services\\VenueService.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Services\\VenueService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAnwBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:01:53.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EventoService.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Services\\EventoService.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Services\\EventoService.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Services\\EventoService.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Services\\EventoService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAewEEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:01:53.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CrearEventoCommandHandler.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Eventos\\Commands\\CrearEvento\\CrearEventoCommandHandler.cs",
+              "RelativeDocumentMoniker": "Eventos.Application\\Features\\Eventos\\Commands\\CrearEvento\\CrearEventoCommandHandler.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Eventos\\Commands\\CrearEvento\\CrearEventoCommandHandler.cs",
+              "RelativeToolTip": "Eventos.Application\\Features\\Eventos\\Commands\\CrearEvento\\CrearEventoCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:28:32.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "20260620145334_V1.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Migrations\\20260620145334_V1.cs",
               "RelativeDocumentMoniker": "Eventos.Infrastructure\\Migrations\\20260620145334_V1.cs",
@@ -171,90 +277,11 @@
               "RelativeToolTip": "Eventos.Infrastructure\\Migrations\\20260620145334_V1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T14:53:34.667Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "VenueConfiguration.cs",
-              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Configurations\\VenueConfiguration.cs",
-              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Configurations\\VenueConfiguration.cs",
-              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Configurations\\VenueConfiguration.cs",
-              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Configurations\\VenueConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T14:42:59.28Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ReservaConfiguration.cs",
-              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Configurations\\ReservaConfiguration.cs",
-              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Configurations\\ReservaConfiguration.cs",
-              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Configurations\\ReservaConfiguration.cs",
-              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Configurations\\ReservaConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T14:42:58.476Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "20260620140721_V1.cs",
-              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Migrations\\20260620140721_V1.cs",
-              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Migrations\\20260620140721_V1.cs",
-              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Migrations\\20260620140721_V1.cs",
-              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Migrations\\20260620140721_V1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T14:07:21.253Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "DependencyInjection.cs",
-              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\DependencyInjection.cs",
-              "RelativeDocumentMoniker": "Eventos.Infrastructure\\DependencyInjection.cs",
-              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\DependencyInjection.cs",
-              "RelativeToolTip": "Eventos.Infrastructure\\DependencyInjection.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T13:27:41.325Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-20T14:53:34.667Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\appsettings.json",
-              "RelativeDocumentMoniker": "Eventos.Api\\appsettings.json",
-              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\appsettings.json",
-              "RelativeToolTip": "Eventos.Api\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-19T19:13:35.233Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "EventosDbContext.cs",
-              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Context\\EventosDbContext.cs",
-              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Context\\EventosDbContext.cs",
-              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Context\\EventosDbContext.cs",
-              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Context\\EventosDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T00:52:34.588Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
               "Title": "EventoConfiguration.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Configurations\\EventoConfiguration.cs",
               "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Configurations\\EventoConfiguration.cs",
@@ -262,12 +289,119 @@
               "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Configurations\\EventoConfiguration.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:42:29.605Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:42:29.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReservaRepository.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Repositories\\ReservaRepository.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Repositories\\ReservaRepository.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Repositories\\ReservaRepository.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Repositories\\ReservaRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wCcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:18:46.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VenueConfiguration.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Configurations\\VenueConfiguration.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Configurations\\VenueConfiguration.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Configurations\\VenueConfiguration.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Configurations\\VenueConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T14:42:59.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReservaConfiguration.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Configurations\\ReservaConfiguration.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Configurations\\ReservaConfiguration.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Configurations\\ReservaConfiguration.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Configurations\\ReservaConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T14:42:58.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260620140721_V1.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Migrations\\20260620140721_V1.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Migrations\\20260620140721_V1.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Migrations\\20260620140721_V1.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Migrations\\20260620140721_V1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T14:07:21.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ListarVenuesQueryHandler.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Venues\\Queries\\ListarVenues\\ListarVenuesQueryHandler.cs",
+              "RelativeDocumentMoniker": "Eventos.Application\\Features\\Venues\\Queries\\ListarVenues\\ListarVenuesQueryHandler.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Venues\\Queries\\ListarVenues\\ListarVenuesQueryHandler.cs",
+              "RelativeToolTip": "Eventos.Application\\Features\\Venues\\Queries\\ListarVenues\\ListarVenuesQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:25:07.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EventosEndpoints.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Endpoints\\EventosEndpoints.cs",
+              "RelativeDocumentMoniker": "Eventos.Api\\Endpoints\\EventosEndpoints.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Endpoints\\EventosEndpoints.cs",
+              "RelativeToolTip": "Eventos.Api\\Endpoints\\EventosEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:09:39.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VenuesEndpoints.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Endpoints\\VenuesEndpoints.cs",
+              "RelativeDocumentMoniker": "Eventos.Api\\Endpoints\\VenuesEndpoints.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Endpoints\\VenuesEndpoints.cs",
+              "RelativeToolTip": "Eventos.Api\\Endpoints\\VenuesEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:24:07.195Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T13:27:41.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EventosDbContext.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Context\\EventosDbContext.cs",
+              "RelativeDocumentMoniker": "Eventos.Infrastructure\\Persistence\\Context\\EventosDbContext.cs",
+              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Persistence\\Context\\EventosDbContext.cs",
+              "RelativeToolTip": "Eventos.Infrastructure\\Persistence\\Context\\EventosDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T00:52:34.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
               "Title": "EventoResponse.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Eventos\\EventoResponse.cs",
               "RelativeDocumentMoniker": "Eventos.Application\\Features\\Eventos\\EventoResponse.cs",
@@ -275,12 +409,11 @@
               "RelativeToolTip": "Eventos.Application\\Features\\Eventos\\EventoResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:29:03.518Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:29:03.518Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 25,
               "Title": "Venue.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Domain\\Entities\\Venue.cs",
               "RelativeDocumentMoniker": "Eventos.Domain\\Entities\\Venue.cs",
@@ -288,12 +421,11 @@
               "RelativeToolTip": "Eventos.Domain\\Entities\\Venue.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:35:33.965Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:35:33.965Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 20,
               "Title": "Reserva.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Domain\\Entities\\Reserva.cs",
               "RelativeDocumentMoniker": "Eventos.Domain\\Entities\\Reserva.cs",
@@ -301,12 +433,11 @@
               "RelativeToolTip": "Eventos.Domain\\Entities\\Reserva.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T01:50:57.136Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-20T01:50:57.136Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 22,
               "Title": "Entity.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Domain\\Common\\Entity.cs",
               "RelativeDocumentMoniker": "Eventos.Domain\\Common\\Entity.cs",
@@ -314,12 +445,11 @@
               "RelativeToolTip": "Eventos.Domain\\Common\\Entity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:47:30.847Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:47:30.847Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 23,
               "Title": "ReporteOcupacionEventoResponse.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Features\\Eventos\\ReporteOcupacionEventoResponse.cs",
               "RelativeDocumentMoniker": "Eventos.Application\\Features\\Eventos\\ReporteOcupacionEventoResponse.cs",
@@ -327,24 +457,22 @@
               "RelativeToolTip": "Eventos.Application\\Features\\Eventos\\ReporteOcupacionEventoResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:30:08.325Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:30:08.325Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "RegexGenerator.g.cs [generado]",
+              "DocumentIndex": 26,
+              "Title": "RegexGenerator.g.cs",
               "DocumentMoniker": "C:\\Users\\Administrador\\AppData\\Local\\Temp\\VSGeneratedDocuments\\33765019-2526-106a-8b6a-bcc270f32f83\\RegexGenerator.g.cs",
               "ToolTip": "RegexGenerator.g.cs [generado por System.Text.RegularExpressions.Generator.RegexGenerator]",
               "ViewState": "AgIAAAoAAAAAAAAAAAAIwB0AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "OverriddenToolTip": "RegexGenerator.g.cs [generado por System.Text.RegularExpressions.Generator.RegexGenerator]",
-              "WhenOpened": "2026-06-19T22:30:53.883Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:30:53.883Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 19,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Program.cs",
               "RelativeDocumentMoniker": "Eventos.Api\\Program.cs",
@@ -352,12 +480,11 @@
               "RelativeToolTip": "Eventos.Api\\Program.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T19:13:52.176Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T19:13:52.176Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 21,
               "Title": "Evento.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Domain\\Entities\\Evento.cs",
               "RelativeDocumentMoniker": "Eventos.Domain\\Entities\\Evento.cs",
@@ -365,12 +492,11 @@
               "RelativeToolTip": "Eventos.Domain\\Entities\\Evento.cs",
               "ViewState": "AgIAAB0AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T00:54:29.103Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-20T00:54:29.103Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 27,
               "Title": "CodigoReservaGenerator.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Infrastructure\\Services\\CodigoReservaGenerator.cs",
               "RelativeDocumentMoniker": "Eventos.Infrastructure\\Services\\CodigoReservaGenerator.cs",
@@ -378,12 +504,11 @@
               "RelativeToolTip": "Eventos.Infrastructure\\Services\\CodigoReservaGenerator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:30:39.66Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:30:39.66Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 29,
               "Title": "IDateTimeProvider.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Interfaces\\Services\\IDateTimeProvider.cs",
               "RelativeDocumentMoniker": "Eventos.Application\\Interfaces\\Services\\IDateTimeProvider.cs",
@@ -391,12 +516,11 @@
               "RelativeToolTip": "Eventos.Application\\Interfaces\\Services\\IDateTimeProvider.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:29:35.336Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:29:35.336Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 28,
               "Title": "ICodigoReservaGenerator.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Interfaces\\Services\\ICodigoReservaGenerator.cs",
               "RelativeDocumentMoniker": "Eventos.Application\\Interfaces\\Services\\ICodigoReservaGenerator.cs",
@@ -404,12 +528,11 @@
               "RelativeToolTip": "Eventos.Application\\Interfaces\\Services\\ICodigoReservaGenerator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:29:27.529Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:29:27.529Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 30,
               "Title": "ValidationBehavior.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Application\\Common\\Behaviors\\ValidationBehavior.cs",
               "RelativeDocumentMoniker": "Eventos.Application\\Common\\Behaviors\\ValidationBehavior.cs",
@@ -417,12 +540,11 @@
               "RelativeToolTip": "Eventos.Application\\Common\\Behaviors\\ValidationBehavior.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:28:42.691Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:28:42.691Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 31,
               "Title": "GlobalExceptionHandler.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\GlobalExceptionHandler.cs",
               "RelativeDocumentMoniker": "Eventos.Api\\GlobalExceptionHandler.cs",
@@ -430,12 +552,11 @@
               "RelativeToolTip": "Eventos.Api\\GlobalExceptionHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:28:16.072Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:28:16.072Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 33,
               "Title": "ReservasEndpoints.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Endpoints\\ReservasEndpoints.cs",
               "RelativeDocumentMoniker": "Eventos.Api\\Endpoints\\ReservasEndpoints.cs",
@@ -443,25 +564,11 @@
               "RelativeToolTip": "Eventos.Api\\Endpoints\\ReservasEndpoints.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:20:14.54Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:20:14.54Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "EventosEndpoints.cs",
-              "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Endpoints\\EventosEndpoints.cs",
-              "RelativeDocumentMoniker": "Eventos.Api\\Endpoints\\EventosEndpoints.cs",
-              "ToolTip": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Endpoints\\EventosEndpoints.cs",
-              "RelativeToolTip": "Eventos.Api\\Endpoints\\EventosEndpoints.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:09:39.605Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 34,
               "Title": "IEndpointsModule.cs",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Common\\Interfaces\\IEndpointsModule.cs",
               "RelativeDocumentMoniker": "Eventos.Api\\Common\\Interfaces\\IEndpointsModule.cs",
@@ -469,12 +576,11 @@
               "RelativeToolTip": "Eventos.Api\\Common\\Interfaces\\IEndpointsModule.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T22:04:58.502Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T22:04:58.502Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 35,
               "Title": "launchSettings.json",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Eventos.Api\\Properties\\launchSettings.json",
@@ -482,12 +588,11 @@
               "RelativeToolTip": "Eventos.Api\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-19T21:57:43.36Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T21:57:43.36Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 32,
               "Title": "Eventos.Api.http",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Eventos.Api.http",
               "RelativeDocumentMoniker": "Eventos.Api\\Eventos.Api.http",
@@ -495,12 +600,11 @@
               "RelativeToolTip": "Eventos.Api\\Eventos.Api.http",
               "ViewState": "AgIAABsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2026-06-19T19:13:38.346Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T19:13:38.346Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 36,
               "Title": "Dockerfile",
               "DocumentMoniker": "E:\\private\\Juan\\Pruebas t\u00E9cnicas\\repos\\github\\eventos-api\\Eventos.Api\\Dockerfile",
               "RelativeDocumentMoniker": "Eventos.Api\\Dockerfile",
@@ -508,8 +612,7 @@
               "RelativeToolTip": "Eventos.Api\\Dockerfile",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-06-19T19:03:40.81Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T19:03:40.81Z"
             }
           ]
         }
