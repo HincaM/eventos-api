@@ -66,3 +66,5 @@ app.UseAuthorization();
 app.MapEndpointsModules(typeof(Program).Assembly);
 
 app.Run();
+
+public partial class Program;

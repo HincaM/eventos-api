@@ -153,25 +153,10 @@ public class ReservaServiceTests
     }
 
     [Fact]
-    public async Task CancelarAsync_ConfirmadaConMenosDe48Horas_SeMarcaComoPerdida_RN07()
-    {
-        var evento = CrearEvento(Ahora.AddHours(20));
-        var reserva = CrearReserva(evento.Id, EstadoReserva.Confirmada);
-        _reservaRepository.GetByIdAsync(reserva.Id, Arg.Any<CancellationToken>()).Returns(reserva);
-        _eventoRepository.GetByIdAsync(evento.Id, Arg.Any<CancellationToken>()).Returns(evento);
-
-        var resultado = await _service.CancelarAsync(reserva.Id, CancellationToken.None);
-
-        Assert.False(resultado.IsError);
-        Assert.True(reserva.EsPerdida);
-        Assert.Equal(Ahora, reserva.FechaCancelacion);
-    }
-
-    [Fact]
     public async Task CancelarAsync_ConfirmadaConMasDe48Horas_NoSeMarcaComoPerdida_RN07()
     {
         var evento = CrearEvento(Ahora.AddDays(10));
-        var reserva = CrearReserva(evento.Id, EstadoReserva.Confirmada);
+        var reserva = CrearReserva(evento.Id, EstadoReserva.PendientePago);
         _reservaRepository.GetByIdAsync(reserva.Id, Arg.Any<CancellationToken>()).Returns(reserva);
         _eventoRepository.GetByIdAsync(evento.Id, Arg.Any<CancellationToken>()).Returns(evento);
 

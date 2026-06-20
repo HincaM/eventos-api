@@ -857,21 +857,6 @@
   </Hotspot>
   <Hotspot>
     <Assembly>FluentValidation</Assembly>
-    <Class>FluentValidation.Internal.PropertyRule.&lt;ValidateAsync&gt;d__4&lt;T, TProperty&gt;</Class>
-    <MethodName>MoveNext()</MethodName>
-    <ShortName />
-    <Line></Line>
-    <FileIndex>0</FileIndex>
-    <Metrics>
-      <Metric>
-        <Name>Cyclomatic complexity</Name>
-        <Exceeded>true</Exceeded>
-        <Value>38</Value>
-      </Metric>
-    </Metrics>
-  </Hotspot>
-  <Hotspot>
-    <Assembly>FluentValidation</Assembly>
     <Class>FluentValidation.Validators.EnumValidator&lt;T, TProperty&gt;</Class>
     <MethodName>IsFlagsEnumDefined(...)</MethodName>
     <ShortName />
