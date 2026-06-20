@@ -12,15 +12,15 @@ public class EventosEndpoints : IEndpointsModule
     {
         var group = app.MapGroup("eventos").WithTags("Eventos");
 
-        group.MapPost("/", CrearEvento).RequireAuthorization();
-        group.MapGet("/", ListarEventos);
-        group.MapGet("/{id:guid}/reporte-ocupacion", ObtenerReporteOcupacion).RequireAuthorization();
+        group.MapPost("/crearEvento", Crear).RequireAuthorization();
+        group.MapGet("/listarEventos", Listar);
+        group.MapGet("/reporte-ocupacion/{id:guid}", ObtenerReporteOcupacion).RequireAuthorization();
     }
 
-    private static async Task<IResult> CrearEvento(CrearEventoCommand request, ISender sender, CancellationToken cancellationToken)
+    private static async Task<IResult> Crear(CrearEventoCommand request, ISender sender, CancellationToken cancellationToken)
         => (await sender.Send(request, cancellationToken)).Match(Results.Ok, Problem);
 
-    private static async Task<IResult> ListarEventos([AsParameters] ListarEventosQuery query, ISender sender, CancellationToken cancellationToken)
+    private static async Task<IResult> Listar([AsParameters] ListarEventosQuery query, ISender sender, CancellationToken cancellationToken)
         => (await sender.Send(query, cancellationToken)).Match(Results.Ok, Problem);
 
     private static async Task<IResult> ObtenerReporteOcupacion(Guid id, ISender sender, CancellationToken cancellationToken)

@@ -10,7 +10,7 @@ public class VenuesEndpoints : IEndpointsModule
     {
         var group = app.MapGroup("venues").WithTags("Venues");
 
-        group.MapGet("/", ListarVenues);
+        group.MapGet("/listar", ListarVenues);
     }
 
     private static async Task<IResult> ListarVenues(ISender sender, CancellationToken cancellationToken)

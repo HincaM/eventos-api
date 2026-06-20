@@ -25,16 +25,12 @@ public class ReservaService(
     {
         var evento = await eventoRepository.GetByIdAsync(eventoId, cancellationToken);
         if (evento is null)
-        {
             return DomainErrors.Evento.NoEncontrado;
-        }
 
         var ahora = dateTimeProvider.Now;
 
         if (evento.EstadoActual(ahora) != EstadoEventoActual.Activo)
-        {
             return DomainErrors.Evento.NoActivo;
-        }
 
         var reserva = new Reserva(
             Guid.NewGuid(), eventoId, cantidad, nombreComprador, emailComprador,
@@ -42,53 +38,75 @@ public class ReservaService(
 
         await reservaRepository.AddAsync(reserva, cancellationToken);
 
-        return ToResponse(reserva);
+        return new ReservaResponse(
+            reserva.Id,
+            reserva.EventoId,
+            reserva.Cantidad,
+            reserva.NombreComprador,
+            reserva.EmailComprador,
+            reserva.Estado.ToString(),
+            reserva.CodigoReserva,
+            reserva.FechaReserva,
+            reserva.FechaCancelacion);
+    }
+
+    public async Task<ErrorOr<List<ReservaResponse>>> ListarAsync(ReservaFiltro filtro, CancellationToken cancellationToken)
+    {
+        var reservas = await reservaRepository.ListAsync(filtro, cancellationToken);
+
+        return reservas.Select(reserva => new ReservaResponse(
+            reserva.Id,
+            reserva.EventoId,
+            reserva.Cantidad,
+            reserva.NombreComprador,
+            reserva.EmailComprador,
+            reserva.Estado.ToString(),
+            reserva.CodigoReserva,
+            reserva.FechaReserva,
+            reserva.FechaCancelacion)).ToList();
     }
 
     public async Task<ErrorOr<ReservaResponse>> ConfirmarPagoAsync(Guid reservaId, CancellationToken cancellationToken)
     {
         var reserva = await reservaRepository.GetByIdAsync(reservaId, cancellationToken);
         if (reserva is null)
-        {
             return DomainErrors.Reserva.NoEncontrada;
-        }
 
         if (reserva.Estado is EstadoReserva.Confirmada or EstadoReserva.Cancelada)
-        {
             return DomainErrors.Reserva.NoSePuedeConfirmar;
-        }
 
         var codigoResult = await GenerarCodigoUnicoAsync(cancellationToken);
-        if (codigoResult.IsError)
-        {
+        if (codigoResult.IsError) 
             return codigoResult.Errors;
-        }
 
         reserva.ConfirmarPago(codigoResult.Value);
 
         await reservaRepository.UpdateAsync(reserva, cancellationToken);
 
-        return ToResponse(reserva);
+        return new ReservaResponse(
+        reserva.Id,
+        reserva.EventoId,
+        reserva.Cantidad,
+        reserva.NombreComprador,
+        reserva.EmailComprador,
+        reserva.Estado.ToString(),
+        reserva.CodigoReserva,
+        reserva.FechaReserva,
+        reserva.FechaCancelacion);
     }
 
     public async Task<ErrorOr<ReservaResponse>> CancelarAsync(Guid reservaId, CancellationToken cancellationToken)
     {
         var reserva = await reservaRepository.GetByIdAsync(reservaId, cancellationToken);
         if (reserva is null)
-        {
             return DomainErrors.Reserva.NoEncontrada;
-        }
 
         var evento = await eventoRepository.GetByIdAsync(reserva.EventoId, cancellationToken);
         if (evento is null)
-        {
             return DomainErrors.Evento.NoEncontrado;
-        }
 
-        if (reserva.Estado == EstadoReserva.Cancelada)
-        {
+        if (reserva is { Estado: EstadoReserva.Cancelada or EstadoReserva.Confirmada })
             return DomainErrors.Reserva.NoSePuedeCancelar;
-        }
 
         var ahora = dateTimeProvider.Now;
         var horasParaInicio = (evento.FechaInicio - ahora).TotalHours;
@@ -98,7 +116,16 @@ public class ReservaService(
 
         await reservaRepository.UpdateAsync(reserva, cancellationToken);
 
-        return ToResponse(reserva);
+        return new ReservaResponse(
+        reserva.Id,
+        reserva.EventoId,
+        reserva.Cantidad,
+        reserva.NombreComprador,
+        reserva.EmailComprador,
+        reserva.Estado.ToString(),
+        reserva.CodigoReserva,
+        reserva.FechaReserva,
+        reserva.FechaCancelacion);
     }
 
     private async Task<ErrorOr<string>> GenerarCodigoUnicoAsync(CancellationToken cancellationToken)
@@ -114,15 +141,4 @@ public class ReservaService(
 
         return DomainErrors.Reserva.NoSeEncontroCodigoUnico;
     }
-
-    private static ReservaResponse ToResponse(Reserva reserva) => new(
-        reserva.Id,
-        reserva.EventoId,
-        reserva.Cantidad,
-        reserva.NombreComprador,
-        reserva.EmailComprador,
-        reserva.Estado.ToString(),
-        reserva.CodigoReserva,
-        reserva.FechaReserva,
-        reserva.FechaCancelacion);
 }

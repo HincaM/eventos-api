@@ -11,6 +11,28 @@ public class ReservaRepository(EventosDbContext dbContext) : Repository<Reserva>
     public Task<Reserva?> GetByIdAsync(Guid id, CancellationToken cancellationToken) =>
         GetQuery().FirstOrDefaultAsync(r => r.Id == id, cancellationToken);
 
+    public Task<List<Reserva>> ListAsync(ReservaFiltro filtro, CancellationToken cancellationToken)
+    {
+        var query = GetQuery();
+
+        if (filtro.EventoId is not null)
+        {
+            query = query.Where(r => r.EventoId == filtro.EventoId);
+        }
+
+        if (filtro.Estado is not null)
+        {
+            query = query.Where(r => r.Estado == filtro.Estado);
+        }
+
+        if (!string.IsNullOrWhiteSpace(filtro.NombreComprador))
+        {
+            query = query.Where(r => r.NombreComprador.ToUpper().Contains(filtro.NombreComprador.ToUpper()));
+        }
+
+        return query.OrderByDescending(r => r.FechaReserva).ToListAsync(cancellationToken);
+    }
+
     public Task<int> GetCantidadOcupadaAsync(Guid eventoId, CancellationToken cancellationToken) =>
         GetQuery()
             .Where(r => r.EventoId == eventoId &&
