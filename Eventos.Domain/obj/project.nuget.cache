@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "irnZ+wZ404k=",
+  "success": true,
+  "projectFilePath": "E:\\private\\Juan\\Pruebas técnicas\\repos\\github\\eventos-api\\Eventos.Domain\\Eventos.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrador\\.nuget\\packages\\erroror\\2.0.1\\erroror.2.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

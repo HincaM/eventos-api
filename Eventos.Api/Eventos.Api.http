@@ -1,0 +1,52 @@
+@Eventos.Api_HostAddress = http://localhost:5267
+
+### Crear evento (RF-01)
+POST {{Eventos.Api_HostAddress}}/api/eventos
+Content-Type: application/json
+
+{
+  "titulo": "Conferencia de Tecnologia",
+  "descripcion": "Una conferencia sobre tecnologia y negocios",
+  "venueId": 1,
+  "capacidadMaxima": 100,
+  "fechaInicio": "2026-07-15T10:00:00",
+  "fechaFin": "2026-07-15T14:00:00",
+  "precio": 50,
+  "tipo": "Conferencia"
+}
+
+###
+
+### Listar eventos con filtros (RF-02)
+GET {{Eventos.Api_HostAddress}}/api/eventos?tipo=Conferencia&venueId=1&estado=Activo&titulo=tecnologia
+Accept: application/json
+
+###
+
+### Reservar entrada (RF-03)
+POST {{Eventos.Api_HostAddress}}/api/eventos/{{eventoId}}/reservas
+Content-Type: application/json
+
+{
+  "cantidad": 2,
+  "nombreComprador": "Juan Perez",
+  "emailComprador": "juan@example.com"
+}
+
+###
+
+### Confirmar pago de reserva (RF-04)
+PATCH {{Eventos.Api_HostAddress}}/api/reservas/{{reservaId}}/confirmar-pago
+
+###
+
+### Cancelar reserva (RF-05)
+PATCH {{Eventos.Api_HostAddress}}/api/reservas/{{reservaId}}/cancelar
+
+###
+
+### Reporte de ocupacion (RF-06)
+GET {{Eventos.Api_HostAddress}}/api/eventos/{{eventoId}}/reporte-ocupacion
+Accept: application/json
+
+###
