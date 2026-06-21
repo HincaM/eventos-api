@@ -71,7 +71,7 @@ public class EventoRepository(EventosDbContext dbContext, IDateTimeProvider date
     public async Task<int> MarcarVencidosComoCompletadosAsync(DateTime ahora, CancellationToken cancellationToken)
     {
         var vencidos = await dbContext.Eventos
-            .Where(e => e.Estado == EstadoEvento.Activo && e.FechaFin < ahora)
+            .Where(e => e.FechaFin < ahora)
             .ToListAsync(cancellationToken);
 
         foreach (var evento in vencidos)

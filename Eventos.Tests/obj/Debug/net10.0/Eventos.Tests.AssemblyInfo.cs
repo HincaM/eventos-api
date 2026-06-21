@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Eventos.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04fed6c8d4e0ac3842ce79091ace844aa7f500bd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+39ad02a77fe384c28491ebc084180876a88c45f0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Eventos.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Eventos.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
