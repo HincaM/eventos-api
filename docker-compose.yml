@@ -34,12 +34,17 @@ services:
     build:
       context: ../eventos-web
       dockerfile: Dockerfile
-    depends_on:
-      - api
+      args:
+        API_URL: "http://localhost:8080"
+        INTERNAL_API_URL: "http://api:8080"
     environment:
       PORT: "4000"
+      NG_ALLOWED_HOSTS: "localhost:4000,localhost"
     ports:
       - "4000:4000"
+    depends_on:
+      api:
+        condition: service_started
 
 volumes:
   mssql-data:
