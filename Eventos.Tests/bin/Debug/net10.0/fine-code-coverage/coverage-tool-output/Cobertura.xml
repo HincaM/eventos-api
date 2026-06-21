@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
-<coverage line-rate="0.312519272278754" branch-rate="0.038534910339565" lines-covered="2027" lines-valid="6486" branches-covered="303" branches-valid="7863" complexity="8949" version="0" timestamp="1781978140">
+<coverage line-rate="0.315789473684211" branch-rate="0.0391309871680854" lines-covered="2064" lines-valid="6536" branches-covered="308" branches-valid="7871" complexity="8962" version="0" timestamp="1781988844">
   <sources />
   <packages>
     <package name="Eventos.Api" line-rate="0.826446280991736" branch-rate="0.883333333333333" complexity="59">
@@ -1912,7 +1912,7 @@
         </class>
       </classes>
     </package>
-    <package name="Eventos.Domain" line-rate="0.99009900990099" branch-rate="0.857142857142857" complexity="73">
+    <package name="Eventos.Domain" line-rate="0.990384615384615" branch-rate="0.875" complexity="76">
       <classes>
         <class name="Eventos.Domain.Common.Entity" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Domain\Common\Entity.cs" line-rate="0.75" branch-rate="0.5" complexity="8">
           <methods>
@@ -1949,7 +1949,7 @@
             <line number="12" hits="0" branch="false" />
           </lines>
         </class>
-        <class name="Eventos.Domain.Entities.Evento" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Domain\Entities\Evento.cs" line-rate="1" branch-rate="1" complexity="24">
+        <class name="Eventos.Domain.Entities.Evento" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Domain\Entities\Evento.cs" line-rate="1" branch-rate="1" complexity="27">
           <methods>
             <method name="get_Titulo" signature="()" line-rate="1" branch-rate="1" complexity="1">
               <lines>
@@ -2071,14 +2071,21 @@
                 <line number="41" hits="1" branch="false" />
               </lines>
             </method>
-            <method name="EstadoActual" signature="(...)" line-rate="1" branch-rate="1" complexity="4">
+            <method name="Completar" signature="()" line-rate="1" branch-rate="1" complexity="1">
               <lines>
-                <line number="44" hits="1" branch="false" />
-                <line number="45" hits="1" branch="true" condition-coverage="100% (2/2)" />
+                <line number="43" hits="1" branch="false" />
+              </lines>
+            </method>
+            <method name="EstadoActual" signature="(...)" line-rate="1" branch-rate="1" complexity="6">
+              <lines>
                 <line number="46" hits="1" branch="false" />
-                <line number="47" hits="1" branch="false" />
-                <line number="50" hits="1" branch="true" condition-coverage="100% (2/2)" />
-                <line number="51" hits="1" branch="false" />
+                <line number="47" hits="1" branch="true" condition-coverage="100% (2/2)" />
+                <line number="48" hits="1" branch="false" />
+                <line number="49" hits="1" branch="false" />
+                <line number="52" hits="1" branch="true" condition-coverage="100% (4/4)" />
+                <line number="53" hits="1" branch="false" />
+                <line number="54" hits="1" branch="false" />
+                <line number="55" hits="1" branch="false" />
               </lines>
             </method>
           </methods>
@@ -2105,12 +2112,15 @@
             <line number="38" hits="1" branch="false" />
             <line number="39" hits="1" branch="false" />
             <line number="41" hits="1" branch="false" />
-            <line number="44" hits="1" branch="false" />
-            <line number="45" hits="1" branch="true" condition-coverage="100% (2/2)" />
+            <line number="43" hits="1" branch="false" />
             <line number="46" hits="1" branch="false" />
-            <line number="47" hits="1" branch="false" />
-            <line number="50" hits="1" branch="true" condition-coverage="100% (2/2)" />
-            <line number="51" hits="1" branch="false" />
+            <line number="47" hits="1" branch="true" condition-coverage="100% (2/2)" />
+            <line number="48" hits="1" branch="false" />
+            <line number="49" hits="1" branch="false" />
+            <line number="52" hits="1" branch="true" condition-coverage="100% (4/4)" />
+            <line number="53" hits="1" branch="false" />
+            <line number="54" hits="1" branch="false" />
+            <line number="55" hits="1" branch="false" />
           </lines>
         </class>
         <class name="Eventos.Domain.Entities.Reserva" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Domain\Entities\Reserva.cs" line-rate="1" branch-rate="1" complexity="21">
@@ -2492,7 +2502,7 @@
         </class>
       </classes>
     </package>
-    <package name="Eventos.Infrastructure" line-rate="0.324324324324324" branch-rate="0.4" complexity="166">
+    <package name="Eventos.Infrastructure" line-rate="0.338116591928251" branch-rate="0.405172413793103" complexity="175">
       <classes>
         <class name="Eventos.Infrastructure.Auth.JwtOptions" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\Auth\JwtOptions.cs" line-rate="1" branch-rate="1" complexity="9">
           <methods>
@@ -2596,48 +2606,126 @@
             <line number="31" hits="1" branch="false" />
           </lines>
         </class>
-        <class name="Eventos.Infrastructure.DependencyInjection" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\DependencyInjection.cs" line-rate="0.941176470588235" branch-rate="1" complexity="1">
+        <class name="Eventos.Infrastructure.BackgroundServices.EventoVencimientoBackgroundService" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\BackgroundServices\EventoVencimientoBackgroundService.cs" line-rate="0.703703703703704" branch-rate="0.5" complexity="5">
           <methods>
-            <method name="AddInfrastructure" signature="(...)" line-rate="0.941176470588235" branch-rate="1" complexity="1">
+            <method name=".ctor" signature="(...)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="9" hits="1" branch="false" />
+                <line number="10" hits="1" branch="false" />
+                <line number="11" hits="1" branch="false" />
+              </lines>
+            </method>
+            <method name=".cctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="1" branch="false" />
+              </lines>
+            </method>
+            <method name="MoveNext" signature="()" line-rate="0.857142857142857" branch-rate="1" complexity="1">
               <lines>
                 <line number="16" hits="1" branch="false" />
                 <line number="17" hits="1" branch="false" />
-                <line number="19" hits="0" branch="false" />
+                <line number="20" hits="1" branch="false" />
                 <line number="21" hits="1" branch="false" />
                 <line number="22" hits="1" branch="false" />
                 <line number="23" hits="1" branch="false" />
-                <line number="24" hits="1" branch="false" />
-                <line number="26" hits="1" branch="false" />
+                <line number="24" hits="0" branch="false" />
+              </lines>
+            </method>
+            <method name="MoveNext" signature="()" line-rate="0.5625" branch-rate="0.5" complexity="2">
+              <lines>
                 <line number="27" hits="1" branch="false" />
+                <line number="28" hits="1" branch="false" />
                 <line number="29" hits="1" branch="false" />
                 <line number="30" hits="1" branch="false" />
-                <line number="31" hits="1" branch="false" />
                 <line number="33" hits="1" branch="false" />
                 <line number="34" hits="1" branch="false" />
-                <line number="35" hits="1" branch="false" />
-                <line number="37" hits="1" branch="false" />
-                <line number="38" hits="1" branch="false" />
+                <line number="35" hits="1" branch="true" condition-coverage="50% (1/2)" />
+                <line number="36" hits="0" branch="false" />
+                <line number="37" hits="0" branch="false" />
+                <line number="38" hits="0" branch="false" />
+                <line number="39" hits="1" branch="false" />
+                <line number="40" hits="0" branch="false" />
+                <line number="41" hits="0" branch="false" />
+                <line number="42" hits="0" branch="false" />
+                <line number="43" hits="0" branch="false" />
+                <line number="44" hits="1" branch="false" />
               </lines>
             </method>
           </methods>
           <lines>
+            <line number="9" hits="1" branch="false" />
+            <line number="10" hits="1" branch="false" />
+            <line number="11" hits="1" branch="false" />
+            <line number="13" hits="1" branch="false" />
             <line number="16" hits="1" branch="false" />
             <line number="17" hits="1" branch="false" />
-            <line number="19" hits="0" branch="false" />
+            <line number="20" hits="1" branch="false" />
             <line number="21" hits="1" branch="false" />
             <line number="22" hits="1" branch="false" />
             <line number="23" hits="1" branch="false" />
-            <line number="24" hits="1" branch="false" />
-            <line number="26" hits="1" branch="false" />
+            <line number="24" hits="0" branch="false" />
             <line number="27" hits="1" branch="false" />
+            <line number="28" hits="1" branch="false" />
             <line number="29" hits="1" branch="false" />
             <line number="30" hits="1" branch="false" />
-            <line number="31" hits="1" branch="false" />
             <line number="33" hits="1" branch="false" />
             <line number="34" hits="1" branch="false" />
+            <line number="35" hits="1" branch="true" condition-coverage="50% (1/2)" />
+            <line number="36" hits="0" branch="false" />
+            <line number="37" hits="0" branch="false" />
+            <line number="38" hits="0" branch="false" />
+            <line number="39" hits="1" branch="false" />
+            <line number="40" hits="0" branch="false" />
+            <line number="41" hits="0" branch="false" />
+            <line number="42" hits="0" branch="false" />
+            <line number="43" hits="0" branch="false" />
+            <line number="44" hits="1" branch="false" />
+          </lines>
+        </class>
+        <class name="Eventos.Infrastructure.DependencyInjection" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\DependencyInjection.cs" line-rate="0.944444444444444" branch-rate="1" complexity="1">
+          <methods>
+            <method name="AddInfrastructure" signature="(...)" line-rate="0.944444444444444" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="1" branch="false" />
+                <line number="18" hits="1" branch="false" />
+                <line number="20" hits="0" branch="false" />
+                <line number="22" hits="1" branch="false" />
+                <line number="23" hits="1" branch="false" />
+                <line number="24" hits="1" branch="false" />
+                <line number="25" hits="1" branch="false" />
+                <line number="27" hits="1" branch="false" />
+                <line number="28" hits="1" branch="false" />
+                <line number="30" hits="1" branch="false" />
+                <line number="31" hits="1" branch="false" />
+                <line number="32" hits="1" branch="false" />
+                <line number="34" hits="1" branch="false" />
+                <line number="35" hits="1" branch="false" />
+                <line number="36" hits="1" branch="false" />
+                <line number="38" hits="1" branch="false" />
+                <line number="40" hits="1" branch="false" />
+                <line number="41" hits="1" branch="false" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="17" hits="1" branch="false" />
+            <line number="18" hits="1" branch="false" />
+            <line number="20" hits="0" branch="false" />
+            <line number="22" hits="1" branch="false" />
+            <line number="23" hits="1" branch="false" />
+            <line number="24" hits="1" branch="false" />
+            <line number="25" hits="1" branch="false" />
+            <line number="27" hits="1" branch="false" />
+            <line number="28" hits="1" branch="false" />
+            <line number="30" hits="1" branch="false" />
+            <line number="31" hits="1" branch="false" />
+            <line number="32" hits="1" branch="false" />
+            <line number="34" hits="1" branch="false" />
             <line number="35" hits="1" branch="false" />
-            <line number="37" hits="1" branch="false" />
+            <line number="36" hits="1" branch="false" />
             <line number="38" hits="1" branch="false" />
+            <line number="40" hits="1" branch="false" />
+            <line number="41" hits="1" branch="false" />
           </lines>
         </class>
         <class name="Eventos.Infrastructure.Migrations.AddUsuarios" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\Migrations\20260620171625_AddUsuarios.cs" line-rate="0" branch-rate="0" complexity="5">
@@ -4198,7 +4286,7 @@
             <line number="22" hits="1" branch="false" />
           </lines>
         </class>
-        <class name="Eventos.Infrastructure.Persistence.Context.EventosDbContext" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\Persistence\Context\EventosDbContext.cs" line-rate="0.5" branch-rate="1" complexity="6">
+        <class name="Eventos.Infrastructure.Persistence.Context.EventosDbContext" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\Persistence\Context\EventosDbContext.cs" line-rate="0.625" branch-rate="1" complexity="6">
           <methods>
             <method name=".ctor" signature="(...)" line-rate="1" branch-rate="1" complexity="1">
               <lines>
@@ -4210,9 +4298,9 @@
                 <line number="8" hits="0" branch="false" />
               </lines>
             </method>
-            <method name="get_Eventos" signature="()" line-rate="0" branch-rate="1" complexity="1">
+            <method name="get_Eventos" signature="()" line-rate="1" branch-rate="1" complexity="1">
               <lines>
-                <line number="9" hits="0" branch="false" />
+                <line number="9" hits="1" branch="false" />
               </lines>
             </method>
             <method name="get_Reservas" signature="()" line-rate="0" branch-rate="1" complexity="1">
@@ -4236,7 +4324,7 @@
           <lines>
             <line number="6" hits="1" branch="false" />
             <line number="8" hits="0" branch="false" />
-            <line number="9" hits="0" branch="false" />
+            <line number="9" hits="1" branch="false" />
             <line number="10" hits="0" branch="false" />
             <line number="11" hits="0" branch="false" />
             <line number="14" hits="1" branch="false" />
@@ -4244,7 +4332,7 @@
             <line number="16" hits="1" branch="false" />
           </lines>
         </class>
-        <class name="Eventos.Infrastructure.Persistence.Repositories.EventoRepository" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\Persistence\Repositories\EventoRepository.cs" line-rate="0.488888888888889" branch-rate="0.388888888888889" complexity="22">
+        <class name="Eventos.Infrastructure.Persistence.Repositories.EventoRepository" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\Persistence\Repositories\EventoRepository.cs" line-rate="0.508474576271186" branch-rate="0.409090909090909" complexity="26">
           <methods>
             <method name=".ctor" signature="(...)" line-rate="1" branch-rate="1" complexity="1">
               <lines>
@@ -4311,6 +4399,24 @@
                 <line number="63" hits="1" branch="false" />
               </lines>
             </method>
+            <method name="MoveNext" signature="()" line-rate="0.571428571428571" branch-rate="0.5" complexity="4">
+              <lines>
+                <line number="72" hits="1" branch="false" />
+                <line number="73" hits="1" branch="false" />
+                <line number="74" hits="1" branch="false" />
+                <line number="75" hits="1" branch="false" />
+                <line number="77" hits="1" branch="true" condition-coverage="50% (1/2)" />
+                <line number="78" hits="0" branch="false" />
+                <line number="79" hits="0" branch="false" />
+                <line number="80" hits="0" branch="false" />
+                <line number="82" hits="1" branch="true" condition-coverage="50% (1/2)" />
+                <line number="83" hits="0" branch="false" />
+                <line number="84" hits="0" branch="false" />
+                <line number="85" hits="0" branch="false" />
+                <line number="87" hits="1" branch="false" />
+                <line number="88" hits="1" branch="false" />
+              </lines>
+            </method>
           </methods>
           <lines>
             <line number="10" hits="1" branch="false" />
@@ -4358,6 +4464,20 @@
             <line number="67" hits="1" branch="false" />
             <line number="68" hits="1" branch="false" />
             <line number="69" hits="1" branch="false" />
+            <line number="72" hits="1" branch="false" />
+            <line number="73" hits="1" branch="false" />
+            <line number="74" hits="1" branch="false" />
+            <line number="75" hits="1" branch="false" />
+            <line number="77" hits="1" branch="true" condition-coverage="50% (1/2)" />
+            <line number="78" hits="0" branch="false" />
+            <line number="79" hits="0" branch="false" />
+            <line number="80" hits="0" branch="false" />
+            <line number="82" hits="1" branch="true" condition-coverage="50% (1/2)" />
+            <line number="83" hits="0" branch="false" />
+            <line number="84" hits="0" branch="false" />
+            <line number="85" hits="0" branch="false" />
+            <line number="87" hits="1" branch="false" />
+            <line number="88" hits="1" branch="false" />
           </lines>
         </class>
         <class name="Eventos.Infrastructure.Persistence.Repositories.Repository.&lt;Add&gt;d__4&lt;T&gt;" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Infrastructure\Persistence\Repositories\Repository.cs" line-rate="1" branch-rate="1" complexity="1">
@@ -6546,7 +6666,7 @@
         </class>
       </classes>
     </package>
-    <package name="Eventos.Tests" line-rate="1" branch-rate="1" complexity="95">
+    <package name="Eventos.Tests" line-rate="1" branch-rate="1" complexity="96">
       <classes>
         <class name="Eventos.Tests.Application.CrearEventoCommandValidatorTests" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Tests\Application\CrearEventoCommandValidatorTests.cs" line-rate="1" branch-rate="1" complexity="23">
           <methods>
@@ -7065,7 +7185,7 @@
             <line number="61" hits="1" branch="false" />
           </lines>
         </class>
-        <class name="Eventos.Tests.Domain.EventoTests" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Tests\Domain\EventoTests.cs" line-rate="1" branch-rate="1" complexity="5">
+        <class name="Eventos.Tests.Domain.EventoTests" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Tests\Domain\EventoTests.cs" line-rate="1" branch-rate="1" complexity="6">
           <methods>
             <method name="CrearEvento" signature="(...)" line-rate="1" branch-rate="1" complexity="1">
               <lines>
@@ -7110,6 +7230,15 @@
                 <line number="52" hits="1" branch="false" />
               </lines>
             </method>
+            <method name="Completar_CambiaEstadoACompletado" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="56" hits="1" branch="false" />
+                <line number="57" hits="1" branch="false" />
+                <line number="59" hits="1" branch="false" />
+                <line number="61" hits="1" branch="false" />
+                <line number="62" hits="1" branch="false" />
+              </lines>
+            </method>
           </methods>
           <lines>
             <line number="10" hits="1" branch="false" />
@@ -7135,6 +7264,11 @@
             <line number="49" hits="1" branch="false" />
             <line number="51" hits="1" branch="false" />
             <line number="52" hits="1" branch="false" />
+            <line number="56" hits="1" branch="false" />
+            <line number="57" hits="1" branch="false" />
+            <line number="59" hits="1" branch="false" />
+            <line number="61" hits="1" branch="false" />
+            <line number="62" hits="1" branch="false" />
           </lines>
         </class>
         <class name="Eventos.Tests.Domain.ReservaTests" filename="E:\private\Juan\Pruebas técnicas\repos\github\eventos-api\Eventos.Tests\Domain\ReservaTests.cs" line-rate="1" branch-rate="1" complexity="4">

@@ -40,6 +40,8 @@ public class Evento : Entity
 
     public void Cancelar() => Estado = EstadoEvento.Cancelado;
 
+    public void Completar() => Estado = EstadoEvento.Completado;
+
     public EstadoEventoActual EstadoActual(DateTime ahora)
     {
         if (Estado == EstadoEvento.Cancelado)
@@ -47,6 +49,8 @@ public class Evento : Entity
             return EstadoEventoActual.Cancelado;
         }
 
-        return ahora > FechaFin ? EstadoEventoActual.Completado : EstadoEventoActual.Activo;
+        return Estado == EstadoEvento.Completado || ahora > FechaFin
+            ? EstadoEventoActual.Completado
+            : EstadoEventoActual.Activo;
     }
 }

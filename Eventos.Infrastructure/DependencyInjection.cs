@@ -1,6 +1,7 @@
 using Eventos.Application.Interfaces.Repositories;
 using Eventos.Application.Interfaces.Services;
 using Eventos.Infrastructure.Auth;
+using Eventos.Infrastructure.BackgroundServices;
 using Eventos.Infrastructure.Persistence.Context;
 using Eventos.Infrastructure.Persistence.Repositories;
 using Eventos.Infrastructure.Services;
@@ -33,6 +34,8 @@ public static class DependencyInjection
         services.Configure<JwtOptions>(options => configuration.GetSection("Jwt").Bind(options));
         services.AddSingleton<IJwtTokenGenerator, JwtTokenGenerator>();
         services.AddScoped<IAuthService, AuthService>();
+
+        services.AddHostedService<EventoVencimientoBackgroundService>();
 
         return services;
     }

@@ -50,4 +50,14 @@ public class EventoTests
 
         Assert.Equal(EstadoEventoActual.Cancelado, evento.EstadoActual(new DateTime(2026, 1, 1)));
     }
+
+    [Fact]
+    public void Completar_CambiaEstadoACompletado()
+    {
+        var evento = CrearEvento(new DateTime(2026, 1, 1), new DateTime(2026, 1, 2));
+
+        evento.Completar();
+
+        Assert.Equal(EstadoEventoActual.Completado, evento.EstadoActual(new DateTime(2026, 1, 1)));
+    }
 }

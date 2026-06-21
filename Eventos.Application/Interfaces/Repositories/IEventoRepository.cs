@@ -11,4 +11,6 @@ public interface IEventoRepository
     Task<List<Evento>> ListAsync(EventoFiltro filtro, CancellationToken cancellationToken);
 
     Task AddAsync(Evento evento, CancellationToken cancellationToken);
+
+    Task<int> MarcarVencidosComoCompletadosAsync(DateTime ahora, CancellationToken cancellationToken);
 }
